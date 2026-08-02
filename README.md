@@ -1,39 +1,50 @@
-# T. Riley
+# T. Riley Garrett
 
-Program and operations leader focused on technical programs, live events, community systems, and the operating structure behind complex work.
+I build practical software for event operations, online communities, workflow automation, and interactive experiences.
 
-## What I do
+My work focuses on turning operational problems into maintainable systems—combining product thinking, hands-on development, testing, documentation, and AI-assisted engineering.
 
-- Lead complex programs where technical, operational, and human systems have to move together.
-- Build repeatable operating systems for teams, communities, events, and platforms.
-- Use automation, documentation, and lightweight tooling to reduce coordination drag.
+## Current focus
 
-## At a glance
+- Building scalable event check-in, queue, kiosk, staffing, and reporting systems
+- Developing Discord automation and community-management infrastructure
+- Creating cross-platform interactive experiences with Godot
+- Improving code quality through testing, observability, documentation, and structured agent workflows
 
-- 10+ years in the gaming industry
-- 15+ years of military and air traffic control experience
-- 12+ large-scale events led or supported
-- 40+ operations planned and executed
+## Featured projects
 
-## Featured work
-
-| Project | Focus | Why it matters |
+| Project | What it does | Technology |
 |---|---|---|
-| [TRiley-Nexus](https://github.com/Chromeninja/TRiley-Nexus) | Portfolio system | Astro + GitHub Pages portfolio built around structured content |
-| Quantum Vegas 2955 | Event operations | Co-produced a 200+ attendee Star Citizen fan convention in Las Vegas |
-| Discord Governance | Community systems | Governance, permissions, and automation strategy for large-scale Discord operations |
-| Automated Refund Flow | Program/process automation | Reduced Ubisoft e-commerce support tickets by 30%+ |
+| **Event Ops Manager** | Full-stack platform for live-event registration, waivers, kiosk check-in, player queues, session management, staffing, and operational reporting | TypeScript, Node.js, REST APIs, SQL, Vite |
+| [**TEST Squadron Discord Bot**](https://github.com/Chromeninja/test_squadron_discord_bot) | Production Discord platform for member verification, role automation, managed voice channels, activity metrics, permissions, and web-based administration | Python, discord.py, aiohttp, SQLite |
+| [**KaleiDrift**](https://github.com/Chromeninja/Kaleidrift) | Cross-platform procedural flight game featuring ray-marched fractal environments, adaptive rendering, touch controls, and automated Android, Windows, and Web builds | Godot 4, GDScript, GLSL, GitHub Actions |
+| [**TRiley Nexus**](https://github.com/Chromeninja/TRiley-Nexus) | Structured portfolio and project site deployed through GitHub Pages | Astro, TypeScript, JavaScript, GitHub Actions |
+| [**VR Zone Check-In**](https://github.com/Chromeninja/VRZoneCheckIn_GoogleSheet) | Earlier event check-in and operational automation system built around Google Workspace | Google Apps Script, JavaScript, Google Sheets |
 
-## How I work
+## Technical areas
 
-I default to systems thinking, written clarity, operational discipline, and repeatable process. I care about diagnosing the real problem before designing the fix, building systems other people can run, and creating enough structure for teams to move without constant heroics.
+**Languages**  
+`TypeScript` · `JavaScript` · `Python` · `GDScript` · `SQL` · `HTML` · `CSS`
 
-## Tools and systems
+**Platforms and frameworks**  
+`Node.js` · `Discord.py` · `Godot 4` · `Astro` · `Vite` · `Google Apps Script` · `REST APIs`
 
-`Program Management` · `Operations Design` · `Discord` · `Automation` · `Python` · `Node.js` · `REST APIs` · `Astro` · `TypeScript` · `GitHub Pages` · `AI Workflows`
+**Engineering practices**  
+`Automated Testing` · `CI/CD` · `GitHub Actions` · `Database Design` · `Role-Based Access Control` · `Observability` · `Technical Documentation` · `AI-Assisted Development`
+
+## How I build
+
+I approach development as both a software and systems-design problem. I prioritize:
+
+- Clear domain models and predictable user flows
+- Maintainable architecture over one-off fixes
+- Security-conscious permissions and data handling
+- Automated tests for critical operational paths
+- Documentation that supports both human contributors and coding agents
+- Production feedback from real users and live operating environments
 
 ## Connect
 
-- Portfolio: https://chromeninja.github.io/TRiley-Nexus/
-- LinkedIn: https://www.linkedin.com/in/trileygarrett/
-- GitHub: https://github.com/Chromeninja
+- [Portfolio](https://chromeninja.github.io/TRiley-Nexus/)
+- [LinkedIn](https://www.linkedin.com/in/trileygarrett/)
+- [GitHub](https://github.com/Chromeninja)
